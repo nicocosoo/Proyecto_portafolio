@@ -1,4 +1,10 @@
 <body>
     <h1 style="color:#ff5733; font-size:24px; font-family:Arial,sans-serif;">Ejemplo de Título</h1>
     <p style="margin:10px; font-size:14px; color:#555; font-family:Arial,sans-serif;">Esto es un ejemplo de párrafo con color de fuente.</p>
+
+    <ul style="background-color:#f0f0f0; border-radius:8px; padding:10px;">
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+    </ul>
 </body>
